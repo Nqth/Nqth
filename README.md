@@ -37,7 +37,7 @@
 ---
 
 ### **AI, ML & MLOps**
-- Pre-training, fine-tuning and **advancement learning** (RLHF, DPO, iterative RL methods)  
+- Pre-training, fine-tuning and advancement learning (RLHF, DPO, iterative RL methods)  
 - LLM development: training pipelines, data curation, tokenization, evaluation  
 - Model optimization: quantization (GPTQ, AWQ, GGUF), distillation, pruning, LoRA  
 - Scalable model serving (REST, gRPC, serverless endpoints, microservice architectures)  
