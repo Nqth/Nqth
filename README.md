@@ -1,4 +1,4 @@
-# 👋 Hi, I'm **Carmine** <br>
+# 👋 Hi, I'm **Orlando** <br>
 
 🤖 **Artificial Intelligence Engineer at IBM** <br>
 🔬 Focused on designing, building, and deploying intelligent systems <br>
