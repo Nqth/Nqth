@@ -50,7 +50,7 @@
 ---
 
 ## 📫 Contact Me
-📧 **Email:** carmineorl18@gmail.com  
+📧 **Email:** nothino.business@gmail.com  
 
 ---
 
